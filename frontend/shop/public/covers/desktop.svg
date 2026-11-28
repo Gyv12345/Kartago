@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Desktop dashboards">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fa"/>
+      <stop offset="1" stop-color="#eceef1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#tile)"/>
+  <ellipse cx="400" cy="648" rx="270" ry="24" fill="#1f2328" opacity="0.06"/>
+  <!-- monitor -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="160" y="210" width="480" height="320" rx="22"/>
+    <path d="M400 530v70M320 630h160"/>
+  </g>
+  <!-- dashboard: bar chart -->
+  <rect x="220" y="360" width="60" height="120" rx="10" fill="#1f2328" opacity="0.2"/>
+  <rect x="300" y="320" width="60" height="160" rx="10" fill="#1f2328" opacity="0.32"/>
+  <rect x="380" y="390" width="60" height="90" rx="10" fill="#1f2328" opacity="0.2"/>
+  <rect x="460" y="280" width="60" height="200" rx="10" fill="#3b82f6"/>
+  <!-- trend line -->
+  <path d="M200 300l90-40 80 30 70-60 90 20" fill="none" stroke="#3b82f6" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+  <circle cx="530" cy="250" r="10" fill="#3b82f6"/>
+</svg>

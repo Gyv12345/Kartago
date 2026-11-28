@@ -1,0 +1,24 @@
+# dependencies / build output
+node_modules/
+dist/
+
+# environment & secrets — never commit
+.env
+.env.*
+!.env.example
+.vercel/
+
+# deployment notes with infrastructure details (keep local only)
+DEPLOY.md
+
+# tooling / local artifacts
+out/
+.v2c/
+.mimosa/
+.video_agent/
+.DS_Store
+*.log
+
+# Go
+backend/server
+*.test

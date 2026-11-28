@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#ece4d7"/>
+<g fill="none" stroke="#6b5d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M230 400 L230 240 Q230 160 300 160 Q370 160 370 240 L370 400 Z"/><line x1="230" y1="400" x2="370" y2="400"/></g>
+<text x="50%" y="88%" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#4a4036" letter-spacing="2">Round 玄关圆镜</text>
+</svg>

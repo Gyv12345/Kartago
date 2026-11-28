@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+<rect width="600" height="600" fill="#f5f1ea"/>
+<g fill="none" stroke="#6b5d4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><rect x="180" y="180" width="240" height="220" rx="6"/><line x1="300" y1="180" x2="300" y2="400"/><line x1="285" y1="280" x2="285" y2="300"/><line x1="315" y1="280" x2="315" y2="300"/></g>
+<text x="50%" y="88%" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#4a4036" letter-spacing="2">Armoire 衣柜</text>
+</svg>

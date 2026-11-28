@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="E-commerce build">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fa"/>
+      <stop offset="1" stop-color="#eceef1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#tile)"/>
+  <ellipse cx="400" cy="648" rx="260" ry="24" fill="#1f2328" opacity="0.06"/>
+  <!-- shopping bag -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M225 330h250l-24 250a24 24 0 0 1-24 21H273a24 24 0 0 1-24-21z"/>
+    <path d="M300 330v-28a50 50 0 0 1 100 0v28"/>
+  </g>
+  <rect x="225" y="330" width="250" height="44" rx="10" fill="#3b82f6" opacity="0.14"/>
+  <!-- product card floating right -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="480" y="300" width="180" height="220" rx="18"/>
+    <path d="M480 380h180"/>
+  </g>
+  <rect x="500" y="322" width="60" height="36" rx="8" fill="#3b82f6"/>
+  <rect x="500" y="404" width="120" height="14" rx="7" fill="#1f2328" opacity="0.22"/>
+  <rect x="500" y="432" width="86" height="14" rx="7" fill="#1f2328" opacity="0.14"/>
+  <rect x="500" y="466" width="72" height="17" rx="8.5" fill="#3b82f6"/>
+  <!-- price tag -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M300 505l-70 24 10 74 74-8z" transform="rotate(-8 300 545)"/>
+  </g>
+  <circle cx="288" cy="548" r="9" fill="#3b82f6"/>
+</svg>

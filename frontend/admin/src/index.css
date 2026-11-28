@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&family=Fira+Code:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  background: #f8fafc;
+  font-family: "Fira Sans", -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* numeric columns / KPI values: tabular monospace for clean alignment */
+.font-data {
+  font-family: "Fira Code", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* table row hover highlight */
+.ant-table-tbody > tr.ant-table-row:hover > td {
+  background: #eef4ff;
+}

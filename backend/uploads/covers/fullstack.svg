@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-label="Full-stack engineering">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f9fa"/>
+      <stop offset="1" stop-color="#eceef1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#tile)"/>
+  <ellipse cx="400" cy="648" rx="260" ry="24" fill="#1f2328" opacity="0.06"/>
+  <!-- browser window -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="170" y="200" width="460" height="330" rx="22"/>
+    <path d="M170 268h460"/>
+  </g>
+  <circle cx="205" cy="234" r="8" fill="#1f2328"/>
+  <circle cx="235" cy="234" r="8" fill="#1f2328"/>
+  <circle cx="265" cy="234" r="8" fill="#1f2328"/>
+  <!-- code lines -->
+  <g stroke-linecap="round">
+    <rect x="210" y="308" width="160" height="17" rx="8.5" fill="#3b82f6"/>
+    <rect x="210" y="348" width="290" height="17" rx="8.5" fill="#1f2328" opacity="0.25"/>
+    <rect x="238" y="388" width="250" height="17" rx="8.5" fill="#1f2328" opacity="0.16"/>
+    <rect x="238" y="428" width="190" height="17" rx="8.5" fill="#1f2328" opacity="0.25"/>
+  </g>
+  <!-- database cylinder, overlapping bottom-right -->
+  <g fill="none" stroke="#1f2328" stroke-width="7" stroke-linecap="round">
+    <ellipse cx="545" cy="540" rx="56" ry="20"/>
+    <path d="M489 540v64c0 11 25 20 56 20s56-9 56-20v-64"/>
+    <path d="M489 572c0 11 25 20 56 20s56-9 56-20"/>
+  </g>
+  <ellipse cx="545" cy="540" rx="56" ry="20" fill="#3b82f6" opacity="0.14"/>
+  <path d="M448 552h-60" stroke="#3b82f6" stroke-width="7" stroke-linecap="round"/>
+</svg>
